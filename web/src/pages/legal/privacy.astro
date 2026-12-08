@@ -1,0 +1,38 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumb from '../../components/Breadcrumb.astro';
+import { site } from '../../data/site';
+
+const updated = 'December 2026';
+---
+<BaseLayout
+  title="Privacy Policy | A.M.Electricals"
+  description="How A.M.Electricals, Kolkata, collects and uses the information you share through our enquiry and quote forms."
+>
+  <section class="container-x pt-10 pb-16 md:pb-24">
+    <Breadcrumb items={[{ label: 'Home', href: '/' }, { label: 'Privacy Policy' }]} />
+    <div class="max-w-[68ch] pt-2">
+      <h1 class="tracking-[-0.045em] mb-4">Privacy Policy</h1>
+      <p class="meta text-ink-500 mb-10">Last updated: {updated}</p>
+
+      <div class="prose-legal space-y-6 text-[1rem] text-ink-700 leading-relaxed">
+        <p>A.M.Electricals ("we", "us") manufactures electrical control panels from Kolkata, India. This policy explains what information we collect through this website and how we use it.</p>
+
+        <h2 class="text-ink-900 font-medium text-[1.2rem] pt-4">What we collect</h2>
+        <p>When you submit an enquiry, quote request or careers application, we collect the details you provide: name, company, phone number, email address, and your message or requirement. Our website host and analytics tools record standard technical data such as IP address, browser type and pages viewed.</p>
+
+        <h2 class="text-ink-900 font-medium text-[1.2rem] pt-4">How we use it</h2>
+        <p>We use your details only to respond to your enquiry, prepare quotations, process job applications, and improve the website. We do not sell your information. We do not share it with third parties except service providers who help us operate the site (hosting, analytics) and only to the extent needed for those services.</p>
+
+        <h2 class="text-ink-900 font-medium text-[1.2rem] pt-4">Cookies and analytics</h2>
+        <p>This site uses cookies and Google tools (including Google Analytics and Google Ads conversion tracking) to understand traffic and measure enquiries. You can block or delete cookies in your browser settings; some site features may then work differently.</p>
+
+        <h2 class="text-ink-900 font-medium text-[1.2rem] pt-4">Data retention and your rights</h2>
+        <p>We keep enquiry records only as long as needed for the business relationship and our records. You may ask us to access, correct or delete the personal information you have given us by writing to the contact below.</p>
+
+        <h2 class="text-ink-900 font-medium text-[1.2rem] pt-4">Contact</h2>
+        <p>Questions about this policy? Reach us at <a href={`mailto:${site.email}`} class="text-signal-600">{site.email}</a> or <a href={`tel:${site.phone}`} class="text-signal-600">{site.phone}</a>, A.M.Electricals, {site.address.street}, {site.address.city}.</p>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

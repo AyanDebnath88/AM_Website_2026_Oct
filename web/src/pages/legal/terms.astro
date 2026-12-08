@@ -1,0 +1,41 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumb from '../../components/Breadcrumb.astro';
+import { site } from '../../data/site';
+
+const updated = 'December 2026';
+---
+<BaseLayout
+  title="Terms of Use | A.M.Electricals"
+  description="Terms governing use of the A.M.Electricals website and the information, quotations and specifications published on it."
+>
+  <section class="container-x pt-10 pb-16 md:pb-24">
+    <Breadcrumb items={[{ label: 'Home', href: '/' }, { label: 'Terms of Use' }]} />
+    <div class="max-w-[68ch] pt-2">
+      <h1 class="tracking-[-0.045em] mb-4">Terms of Use</h1>
+      <p class="meta text-ink-500 mb-10">Last updated: {updated}</p>
+
+      <div class="prose-legal space-y-6 text-[1rem] text-ink-700 leading-relaxed">
+        <p>This website is operated by A.M.Electricals, a control panel manufacturer based in Kolkata, India. By using this site you accept the terms below.</p>
+
+        <h2 class="text-ink-900 font-medium text-[1.2rem] pt-4">Information on this site</h2>
+        <p>Panel specifications, ratings, standards and capabilities shown here are for general guidance. Exact build specifications, compliance certificates and pricing are confirmed in a written quotation for your specific requirement. Product images are representative of our work and may differ from a final build.</p>
+
+        <h2 class="text-ink-900 font-medium text-[1.2rem] pt-4">Quotations and orders</h2>
+        <p>A quotation is an offer to supply on the stated scope, price and lead time, valid for the period noted on it. An order is confirmed only when we accept it in writing. Manufacturing standards referenced (such as IS 8623 and IEC 61439) apply to panels built to the agreed specification.</p>
+
+        <h2 class="text-ink-900 font-medium text-[1.2rem] pt-4">Intellectual property</h2>
+        <p>The content, images, drawings and branding on this site belong to A.M.Electricals and may not be copied or reused without written permission.</p>
+
+        <h2 class="text-ink-900 font-medium text-[1.2rem] pt-4">Liability</h2>
+        <p>We work to keep this site accurate and available but do not warrant it is error-free or uninterrupted. We are not liable for decisions made solely on website content without a written quotation or specification from us.</p>
+
+        <h2 class="text-ink-900 font-medium text-[1.2rem] pt-4">Governing law</h2>
+        <p>These terms are governed by the laws of India, with jurisdiction in the courts of Kolkata, West Bengal.</p>
+
+        <h2 class="text-ink-900 font-medium text-[1.2rem] pt-4">Contact</h2>
+        <p>Questions about these terms? Reach us at <a href={`mailto:${site.email}`} class="text-signal-600">{site.email}</a> or <a href={`tel:${site.phone}`} class="text-signal-600">{site.phone}</a>.</p>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
